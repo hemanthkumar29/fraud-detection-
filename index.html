@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quantum Rush — Hybrid Quantum–Classical RL for Fraud Detection</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Quantum background particles -->
+  <canvas id="quantum-bg"></canvas>
+
+  <!-- ===================== PAGE 1: HOME ===================== -->
+  <section id="page-home" class="page active">
+    <div class="page-content home-content">
+      <div class="home-hero">
+        <div class="quantum-badge">⚛ National Quantum Computing Hackathon</div>
+        <h1 class="home-title">
+          <span class="title-glow">Quantum Rush</span>
+        </h1>
+        <h2 class="home-subtitle-main">
+          Hybrid Quantum–Classical Reinforcement Learning<br />for Financial Fraud Detection
+        </h2>
+        <p class="home-tagline">
+          A self-learning fraud detection system powered by quantum feature extraction and adaptive AI.
+        </p>
+
+        <div class="home-buttons">
+          <button class="hero-btn btn-presentation" onclick="navigateTo('page-presentation')">
+            <span class="btn-icon">📰</span>
+            <span class="btn-label">Presentation Demo</span>
+            <span class="btn-desc">Problem & Solution</span>
+          </button>
+          <button class="hero-btn btn-core featured" onclick="navigateTo('page-core')">
+            <span class="btn-icon">⚙️</span>
+            <span class="btn-label">Core System</span>
+            <span class="btn-desc">Technical Engine</span>
+            <span class="featured-badge">CORE</span>
+          </button>
+          <button class="hero-btn btn-mockup" onclick="navigateTo('page-mockup')">
+            <span class="btn-icon">🧪</span>
+            <span class="btn-label">Mock Up</span>
+            <span class="btn-desc">Live Fraud Demo</span>
+          </button>
+        </div>
+      </div>
+
+      <button class="nav-btn next-btn" onclick="navigateTo('page-presentation')">
+        Start Demo →
+      </button>
+    </div>
+  </section>
+
+  <!-- ===================== PAGE 2: PRESENTATION DEMO ===================== -->
+  <section id="page-presentation" class="page">
+    <div class="page-content">
+      <div class="page-header">
+        <button class="back-btn" onclick="navigateTo('page-home')">← Home</button>
+        <h2 class="section-title">Presentation Demo</h2>
+      </div>
+
+      <!-- Newspaper Headline -->
+      <div class="newspaper-section">
+        <div class="newspaper-headline">
+          <div class="headline-dateline">THE QUANTUM TIMES · FEBRUARY 2026</div>
+          <h1 class="headline-text">"India Loses Billions Annually to Undetected Financial Fraud"</h1>
+          <div class="headline-rule"></div>
+        </div>
+
+        <div class="news-cards">
+          <div class="news-card">
+            <div class="news-card-tag">⚡ BREAKING</div>
+            <h3>UPI Fraud Cases Surge 300% in 3 Years</h3>
+            <p>With digital payments crossing 12 billion monthly transactions, fraudsters exploit real-time payment systems using sophisticated social engineering and synthetic identities. RBI reports losses exceeding ₹14,500 Cr in FY2025.</p>
+          </div>
+          <div class="news-card">
+            <div class="news-card-tag">🔍 INVESTIGATION</div>
+            <h3>Delayed Detection Costs Banks Millions</h3>
+            <p>Traditional rule-based systems detect fraud 48–72 hours after occurrence. By then, funds are layered through multiple accounts, making recovery nearly impossible. Banks absorb 68% of these losses.</p>
+          </div>
+          <div class="news-card">
+            <div class="news-card-tag">📊 ANALYSIS</div>
+            <h3>False Positives Block 1 in 5 Legitimate Transactions</h3>
+            <p>Overly aggressive fraud filters are declining genuine transactions at alarming rates, costing merchants ₹8,200 Cr annually in lost revenue and eroding customer trust in digital payments.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Challenges -->
+      <div class="challenges-section">
+        <h2 class="sub-section-title">
+          <span class="accent-dot"></span> The Challenge
+        </h2>
+        <div class="challenge-grid">
+          <div class="challenge-card">
+            <div class="challenge-icon">📉</div>
+            <h4>Static Classical ML</h4>
+            <p>Traditional models trained on historical data fail to adapt to evolving fraud patterns in real time.</p>
+          </div>
+          <div class="challenge-card">
+            <div class="challenge-icon">🚨</div>
+            <h4>High False Positives</h4>
+            <p>Legitimate transactions flagged as fraud damage customer experience and merchant revenue.</p>
+          </div>
+          <div class="challenge-card">
+            <div class="challenge-icon">🌊</div>
+            <h4>Concept Drift</h4>
+            <p>Fraud tactics change continuously, rendering static decision boundaries obsolete within weeks.</p>
+          </div>
+          <div class="challenge-card">
+            <div class="challenge-icon">⚡</div>
+            <h4>Real-Time Volume</h4>
+            <p>Processing 4,000+ transactions per second demands sub-millisecond inference at massive scale.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Solution -->
+      <div class="solution-section">
+        <h2 class="sub-section-title">
+          <span class="accent-dot green"></span> Our Solution: Quantum Rush
+        </h2>
+        <div class="solution-content">
+          <div class="solution-diagram">
+            <div class="sol-step">
+              <div class="sol-num">01</div>
+              <h4>Quantum Feature Extraction</h4>
+              <p>Parameterized quantum circuits encode transaction data into high-dimensional Hilbert space, capturing non-linear correlations invisible to classical models.</p>
+            </div>
+            <div class="sol-arrow">→</div>
+            <div class="sol-step">
+              <div class="sol-num">02</div>
+              <h4>Reinforcement Learning</h4>
+              <p>An Actor-Critic agent continuously learns from feedback — adapting its decision policy in real time to minimize both missed fraud and false positives.</p>
+            </div>
+            <div class="sol-arrow">→</div>
+            <div class="sol-step">
+              <div class="sol-num">03</div>
+              <h4>Self-Learning Loop</h4>
+              <p>Every false positive becomes a learning signal. The system self-corrects, achieving continuous improvement without manual retraining.</p>
+            </div>
+          </div>
+          <div class="solution-highlight">
+            <div class="highlight-icon">🔮</div>
+            <p><strong>Future-Ready:</strong> Quantum Rush is designed for seamless migration to real quantum hardware as quantum processors scale — ensuring your fraud detection infrastructure is prepared for the quantum era.</p>
+          </div>
+        </div>
+      </div>
+
+      <button class="nav-btn next-btn" onclick="navigateTo('page-mockup')">
+        Next: Mock Up →
+      </button>
+    </div>
+  </section>
+
+  <!-- ===================== PAGE 3: MOCK UP ===================== -->
+  <section id="page-mockup" class="page">
+    <div class="page-content">
+      <div class="page-header">
+        <button class="back-btn" onclick="navigateTo('page-presentation')">← Presentation</button>
+        <h2 class="section-title">Mock Up — Fraud Detection Demo</h2>
+      </div>
+
+      <div class="mockup-layout">
+        <!-- Upload Section -->
+        <div class="upload-section">
+          <div class="upload-box" id="upload-box">
+            <div class="upload-icon">📂</div>
+            <h3>Upload Transaction CSV</h3>
+            <p>Drag & drop your CSV file here, or click to browse</p>
+            <p class="upload-hint">Expected columns: transaction_id, amount, transaction_type, merchant_category, device_type, location, risk_score</p>
+            <input type="file" id="csv-input" accept=".csv" hidden />
+            <button class="upload-btn" onclick="document.getElementById('csv-input').click()">Choose File</button>
+            <span class="file-name" id="file-name"></span>
+          </div>
+          <button class="use-sample-btn" onclick="loadSampleData()">Or use sample data →</button>
+        </div>
+
+        <!-- Preview Table -->
+        <div class="table-section" id="preview-section" style="display:none;">
+          <div class="table-header">
+            <h3>📋 Data Preview</h3>
+            <span class="row-count" id="row-count"></span>
+          </div>
+          <div class="table-wrapper">
+            <table id="preview-table">
+              <thead id="preview-thead"></thead>
+              <tbody id="preview-tbody"></tbody>
+            </table>
+          </div>
+          <button class="process-btn" id="process-btn" onclick="processData()">
+            <span class="process-icon">⚛</span> Process Data with Quantum Rush
+          </button>
+        </div>
+
+        <!-- Processing Animation -->
+        <div class="processing-overlay" id="processing-overlay" style="display:none;">
+          <div class="processing-content">
+            <div class="quantum-spinner"></div>
+            <h3 id="processing-text">Initializing Quantum Circuit...</h3>
+            <div class="processing-steps">
+              <div class="p-step" id="ps1">○ Encoding transaction features</div>
+              <div class="p-step" id="ps2">○ Executing quantum circuit</div>
+              <div class="p-step" id="ps3">○ Extracting Pauli expectation values</div>
+              <div class="p-step" id="ps4">○ Running RL inference</div>
+              <div class="p-step" id="ps5">○ Generating fraud labels</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Results Table -->
+        <div class="table-section results-section" id="results-section" style="display:none;">
+          <div class="table-header">
+            <h3>🎯 Detection Results</h3>
+            <div class="result-stats">
+              <span class="stat fraud-stat" id="fraud-count"></span>
+              <span class="stat legit-stat" id="legit-count"></span>
+            </div>
+          </div>
+          <div class="table-wrapper">
+            <table id="results-table">
+              <thead>
+                <tr>
+                  <th>Transaction ID</th>
+                  <th>Amount</th>
+                  <th>Fraud Probability</th>
+                  <th>Label</th>
+                </tr>
+              </thead>
+              <tbody id="results-tbody"></tbody>
+            </table>
+          </div>
+          <button class="download-btn" onclick="downloadResults()">
+            ⬇ Download Results as CSV
+          </button>
+        </div>
+      </div>
+
+      <button class="nav-btn next-btn" onclick="navigateTo('page-core')">
+        Next: Core System →
+      </button>
+    </div>
+  </section>
+
+  <!-- ===================== PAGE 4: CORE SYSTEM ===================== -->
+  <section id="page-core" class="page">
+    <div class="page-content">
+      <div class="page-header">
+        <button class="back-btn" onclick="navigateTo('page-mockup')">← Mock Up</button>
+        <h2 class="section-title">Core System</h2>
+      </div>
+
+      <div class="core-layout">
+        <!-- Status Panel -->
+        <div class="status-panel">
+          <div class="status-item">
+            <span class="status-dot green-dot"></span>
+            <span>Backend API</span>
+            <span class="status-label online">ONLINE</span>
+          </div>
+          <div class="status-item">
+            <span class="status-dot green-dot"></span>
+            <span>Quantum Simulator</span>
+            <span class="status-label online">ACTIVE</span>
+          </div>
+          <div class="status-item">
+            <span class="status-dot blue-dot"></span>
+            <span>RL Agent</span>
+            <span class="status-label training">LEARNING</span>
+          </div>
+          <div class="status-item">
+            <span class="status-dot green-dot"></span>
+            <span>Feature Pipeline</span>
+            <span class="status-label online">READY</span>
+          </div>
+        </div>
+
+        <!-- Terminal -->
+        <div class="terminal-panel">
+          <div class="terminal-bar">
+            <div class="terminal-dots">
+              <span class="t-dot red"></span>
+              <span class="t-dot yellow"></span>
+              <span class="t-dot green"></span>
+            </div>
+            <span class="terminal-title">quantum-rush-core — zsh</span>
+          </div>
+          <div class="terminal-body" id="terminal-body">
+            <div class="terminal-line prompt">$ quantum-rush --start-core</div>
+          </div>
+        </div>
+
+        <!-- API Panel -->
+        <div class="api-panel">
+          <h3>📡 Sample API Calls</h3>
+          <div class="api-card">
+            <div class="api-method">POST</div>
+            <code>/api/v1/predict</code>
+            <div class="api-body">
+              <pre>{
+  "transaction_id": "TXN-90421",
+  "amount": 48750.00,
+  "type": "wire_transfer",
+  "merchant": "electronics",
+  "device": "mobile",
+  "location": "mumbai",
+  "risk_score": 0.72
+}</pre>
+            </div>
+            <div class="api-response">
+              <span class="response-label">Response 200 OK</span>
+              <pre>{
+  "transaction_id": "TXN-90421",
+  "fraud_probability": 0.89,
+  "label": "FRAUD",
+  "quantum_features": 24,
+  "model_confidence": 0.94,
+  "processing_time_ms": 12.4
+}</pre>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button class="nav-btn next-btn" onclick="navigateTo('page-home')">
+        Restart Demo ↺
+      </button>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
